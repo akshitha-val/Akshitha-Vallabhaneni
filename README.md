@@ -17,7 +17,7 @@ Transforming complex data into actionable business insights through analytics, v
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github">
 </a>
 
-<a href="https://www.linkedin.com/in/vallabhaneni-akshitha">
+<a href="https://www.linkedin.com/in/vallabhaneni-akshitha241">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin">
 </a>
 
@@ -204,7 +204,7 @@ KL University, India
 
 <b>Email:</b> akshithavalla1@gmail.com
 
-<b>LinkedIn:</b> https://www.linkedin.com/in/vallabhaneni-akshitha
+<b>LinkedIn:</b> https://www.linkedin.com/in/vallabhaneni-akshitha241
 
 <b>GitHub:</b> https://github.com/akshitha-val
 
